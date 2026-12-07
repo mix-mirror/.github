@@ -2,18 +2,18 @@
 
 | Repository | Default Branch | Latest Commit Time (UTC) | Commit | Message | Last Synced |
 |---|---|---|---|---|---|
-| [BusyBox](git@github.com:mix-mirror/busybox.git) | master | 2026-12-06T09:47:27Z | `60e1aa1` | volume_id/exfat: fail detection if FAT count is not 1 or 2 | 2026-12-06T21:28:51Z |
-| [ocserv](git@github.com:mix-mirror/ocserv.git) | master | 2026-12-05T23:01:12Z | `8cf996a` | NEWS/meson.build: prepare for 1.6.2 | 2026-12-06T21:27:48Z |
-| [DBus](git@github.com:mix-mirror/dbus.git) | main | 2026-12-04T19:23:32Z | `e56cd19` | Merge branch 'issue581' into 'main' | 2026-12-06T21:29:35Z |
-| [libinput](git@github.com:mix-mirror/libinput.git) | main | 2026-12-03T00:00:35Z | `2b2ea5d` | quirks: tag I2C keyboards as internal | 2026-12-06T21:29:12Z |
-| [modernc.org/ccgo](git@github.com:mix-mirror/modernc.org-ccgo.git) | master | 2026-12-02T17:26:12Z | `b01b001` | v4/lib: keep a local used when removed code held its last use | 2026-12-06T21:28:35Z |
-| [modernc.org/sqlite](git@github.com:mix-mirror/modernc.org-sqlite.git) | master | 2026-12-02T12:58:58Z | `be347d9` | CHANGELOG.md: TEXT and BLOB values are copied without zeroing first | 2026-12-06T21:30:59Z |
-| [iptables](git@github.com:mix-mirror/iptables.git) | master | 2026-11-07T09:39:04Z | `4ff5396` | include: linux: drop bundled copy of types.h | 2026-12-06T21:29:20Z |
-| [mmc-utils](git@github.com:mix-mirror/mmc-utils.git) | master | 2026-10-30T13:57:48Z | `0c1c179` | mmc-utils: Use an unsigned byte counter in DO_IO() | 2026-12-06T21:28:13Z |
-| [xfstests](git@github.com:mix-mirror/xfstests.git) | master | 2026-10-14T21:35:56Z | `d07dca7` | xfs: test unlinked inode list checking and repair with loops | 2026-12-06T21:28:25Z |
-| [cado-nfs](git@github.com:mix-mirror/cado-nfs.git) | master | 2026-10-02T20:39:07Z | `692ecb7` | update README.md | 2026-12-06T21:28:12Z |
-| [ltrace](git@github.com:mix-mirror/ltrace.git) | main | 2026-08-25T01:53:53Z | `3f9b64a` | Fix tests involving pointers to global symbols | 2026-12-06T21:28:40Z |
-| [openconnect](git@github.com:mix-mirror/openconnect.git) | master | 2026-07-19T18:29:13Z | `70d1e79` | Merge branch 'deb_symbols' into 'master' | 2026-12-06T21:28:11Z |
-| [GRUB](git@github.com:mix-mirror/grub.git) | master | 2026-03-13T17:15:37Z | `b07cc37` | SECURITY: Update security team members names/fingerprints | 2026-12-06T21:28:56Z |
-| [rEFInd](git@github.com:mix-mirror/rEFInd.git) | master | 2026-01-07T01:01:06Z | `cf542da` | Fix build problems on Debian Testing caused by objcopy changes | 2026-12-06T21:27:54Z |
-| [BIND](git@github.com:mix-mirror/bind9.git) |  |  |  | ERROR: Git error during push target: SSH could not write data: Failure while draining incoming flow; class=Ssh (23) | 2026-12-06T21:40:27Z |
+| [BusyBox](git@github.com:mix-mirror/busybox.git) | master | 2026-12-06T09:47:27Z | `60e1aa1` | volume_id/exfat: fail detection if FAT count is not 1 or 2 | 2026-12-07T02:50:52Z |
+| [ocserv](git@github.com:mix-mirror/ocserv.git) | master | 2026-12-05T23:01:12Z | `8cf996a` | NEWS/meson.build: prepare for 1.6.2 | 2026-12-07T02:50:34Z |
+| [DBus](git@github.com:mix-mirror/dbus.git) | main | 2026-12-04T19:23:32Z | `e56cd19` | Merge branch 'issue581' into 'main' | 2026-12-07T02:50:59Z |
+| [libinput](git@github.com:mix-mirror/libinput.git) | main | 2026-12-03T00:00:35Z | `2b2ea5d` | quirks: tag I2C keyboards as internal | 2026-12-07T02:50:40Z |
+| [modernc.org/ccgo](git@github.com:mix-mirror/modernc.org-ccgo.git) | master | 2026-12-02T17:26:12Z | `b01b001` | v4/lib: keep a local used when removed code held its last use | 2026-12-07T02:51:24Z |
+| [modernc.org/sqlite](git@github.com:mix-mirror/modernc.org-sqlite.git) | master | 2026-12-02T12:58:58Z | `be347d9` | CHANGELOG.md: TEXT and BLOB values are copied without zeroing first | 2026-12-07T02:53:07Z |
+| [mmc-utils](git@github.com:mix-mirror/mmc-utils.git) | master | 2026-10-30T13:57:48Z | `0c1c179` | mmc-utils: Use an unsigned byte counter in DO_IO() | 2026-12-07T02:50:57Z |
+| [xfstests](git@github.com:mix-mirror/xfstests.git) | master | 2026-10-14T21:35:56Z | `d07dca7` | xfs: test unlinked inode list checking and repair with loops | 2026-12-07T02:50:32Z |
+| [cado-nfs](git@github.com:mix-mirror/cado-nfs.git) | master | 2026-10-02T20:39:07Z | `692ecb7` | update README.md | 2026-12-07T02:50:55Z |
+| [ltrace](git@github.com:mix-mirror/ltrace.git) | main | 2026-08-25T01:53:53Z | `3f9b64a` | Fix tests involving pointers to global symbols | 2026-12-07T02:51:28Z |
+| [openconnect](git@github.com:mix-mirror/openconnect.git) | master | 2026-07-19T18:29:13Z | `70d1e79` | Merge branch 'deb_symbols' into 'master' | 2026-12-07T02:50:53Z |
+| [GRUB](git@github.com:mix-mirror/grub.git) | master | 2026-03-13T17:15:37Z | `b07cc37` | SECURITY: Update security team members names/fingerprints | 2026-12-07T02:52:24Z |
+| [rEFInd](git@github.com:mix-mirror/rEFInd.git) | master | 2026-01-07T01:01:06Z | `cf542da` | Fix build problems on Debian Testing caused by objcopy changes | 2026-12-07T02:50:37Z |
+| [BIND](git@github.com:mix-mirror/bind9.git) |  |  |  | ERROR: Git error during push target: SSH could not write data: Failure while draining incoming flow; class=Ssh (23) | 2026-12-07T03:03:21Z |
+| [iptables](git@github.com:mix-mirror/iptables.git) |  |  |  | ERROR: Git error during fetch origin: SSL error: unknown error; class=Ssl (16) | 2026-12-07T02:51:07Z |
