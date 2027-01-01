@@ -2,18 +2,18 @@
 
 | Repository | Default Branch | Latest Commit Time (UTC) | Commit | Message | Last Synced |
 |---|---|---|---|---|---|
-| [openconnect](git@github.com:mix-mirror/openconnect.git) | master | 2026-12-31T14:43:24Z | `ab5b356` | Merge branch 'json-parser' into 'master' | 2026-12-31T23:23:15Z |
-| [ocserv](git@github.com:mix-mirror/ocserv.git) | master | 2026-12-31T12:55:40Z | `356132e` | Merge branch 'tests-tun-non-ip-no-client-script' into 'master' | 2026-12-31T23:22:56Z |
-| [modernc.org/sqlite](git@github.com:mix-mirror/modernc.org-sqlite.git) | master | 2026-12-30T20:50:26Z | `e9e33df` | rows.go, rows_ctx_test.go, all_test.go, CHANGELOG.md, THREAT-MODEL.md: end the steps Next takes with the query's context | 2026-12-31T23:25:19Z |
-| [BusyBox](git@github.com:mix-mirror/busybox.git) | master | 2026-12-30T11:01:36Z | `a4de0a6` | tls: code shrink | 2026-12-31T23:23:12Z |
-| [BIND](git@github.com:mix-mirror/bind9.git) | main | 2026-12-28T12:10:04Z | `09492c2` | chg: test: Reorganize the nsec_grandparent test | 2026-12-31T23:25:33Z |
-| [libinput](git@github.com:mix-mirror/libinput.git) | main | 2026-12-22T23:58:47Z | `030755f` | quirks: set a narrower circular scroll ring on the Panasonic CF-SV1 | 2026-12-31T23:23:02Z |
-| [iptables](git@github.com:mix-mirror/iptables.git) | master | 2026-12-19T20:17:16Z | `d68f770` | tests: iptables-test: Skip IDLETIMER tests outside init_net | 2026-12-31T23:23:30Z |
-| [DBus](git@github.com:mix-mirror/dbus.git) | main | 2026-12-14T19:27:13Z | `02ed952` | Merge branch 'doxygen' into 'main' | 2026-12-31T23:23:22Z |
-| [modernc.org/ccgo](git@github.com:mix-mirror/modernc.org-ccgo.git) | master | 2026-12-13T11:18:56Z | `0deb996` | v4/lib: skip the unselected _Generic associations in the Go pointer analysis | 2026-12-31T23:23:44Z |
-| [xfstests](git@github.com:mix-mirror/xfstests.git) | master | 2026-11-24T20:30:41Z | `51346b3` | btrfs: test an incremental send scenario with hole punching | 2026-12-31T23:22:54Z |
-| [mmc-utils](git@github.com:mix-mirror/mmc-utils.git) | master | 2026-10-30T13:57:48Z | `0c1c179` | mmc-utils: Use an unsigned byte counter in DO_IO() | 2026-12-31T23:23:20Z |
-| [cado-nfs](git@github.com:mix-mirror/cado-nfs.git) | master | 2026-10-02T20:39:07Z | `692ecb7` | update README.md | 2026-12-31T23:23:18Z |
-| [ltrace](git@github.com:mix-mirror/ltrace.git) | main | 2026-08-25T01:53:53Z | `3f9b64a` | Fix tests involving pointers to global symbols | 2026-12-31T23:23:34Z |
-| [GRUB](git@github.com:mix-mirror/grub.git) | master | 2026-03-13T17:15:37Z | `b07cc37` | SECURITY: Update security team members names/fingerprints | 2026-12-31T23:24:15Z |
-| [rEFInd](git@github.com:mix-mirror/rEFInd.git) | master | 2026-01-07T01:01:06Z | `cf542da` | Fix build problems on Debian Testing caused by objcopy changes | 2026-12-31T23:23:00Z |
+| [BusyBox](git@github.com:mix-mirror/busybox.git) | master | 2027-01-01T01:23:23Z | `3f4945e` | tls: replace alignment-unsafe 16-byte block compare with custom function | 2027-01-01T03:58:27Z |
+| [openconnect](git@github.com:mix-mirror/openconnect.git) | master | 2026-12-31T14:43:24Z | `ab5b356` | Merge branch 'json-parser' into 'master' | 2027-01-01T03:57:42Z |
+| [ocserv](git@github.com:mix-mirror/ocserv.git) | master | 2026-12-31T12:55:40Z | `356132e` | Merge branch 'tests-tun-non-ip-no-client-script' into 'master' | 2027-01-01T03:57:23Z |
+| [modernc.org/sqlite](git@github.com:mix-mirror/modernc.org-sqlite.git) | master | 2026-12-30T20:50:26Z | `e9e33df` | rows.go, rows_ctx_test.go, all_test.go, CHANGELOG.md, THREAT-MODEL.md: end the steps Next takes with the query's context | 2027-01-01T04:00:15Z |
+| [BIND](git@github.com:mix-mirror/bind9.git) | main | 2026-12-28T12:10:04Z | `09492c2` | chg: test: Reorganize the nsec_grandparent test | 2027-01-01T04:00:53Z |
+| [libinput](git@github.com:mix-mirror/libinput.git) | main | 2026-12-22T23:58:47Z | `030755f` | quirks: set a narrower circular scroll ring on the Panasonic CF-SV1 | 2027-01-01T03:58:46Z |
+| [DBus](git@github.com:mix-mirror/dbus.git) | main | 2026-12-14T19:27:13Z | `02ed952` | Merge branch 'doxygen' into 'main' | 2027-01-01T03:59:08Z |
+| [modernc.org/ccgo](git@github.com:mix-mirror/modernc.org-ccgo.git) | master | 2026-12-13T11:18:56Z | `0deb996` | v4/lib: skip the unselected _Generic associations in the Go pointer analysis | 2027-01-01T03:57:37Z |
+| [xfstests](git@github.com:mix-mirror/xfstests.git) | master | 2026-11-24T20:30:41Z | `51346b3` | btrfs: test an incremental send scenario with hole punching | 2027-01-01T03:58:01Z |
+| [mmc-utils](git@github.com:mix-mirror/mmc-utils.git) | master | 2026-10-30T13:57:48Z | `0c1c179` | mmc-utils: Use an unsigned byte counter in DO_IO() | 2027-01-01T03:57:49Z |
+| [cado-nfs](git@github.com:mix-mirror/cado-nfs.git) | master | 2026-10-02T20:39:07Z | `692ecb7` | update README.md | 2027-01-01T03:57:47Z |
+| [ltrace](git@github.com:mix-mirror/ltrace.git) | main | 2026-08-25T01:53:53Z | `3f9b64a` | Fix tests involving pointers to global symbols | 2027-01-01T03:57:40Z |
+| [GRUB](git@github.com:mix-mirror/grub.git) | master | 2026-03-13T17:15:37Z | `b07cc37` | SECURITY: Update security team members names/fingerprints | 2027-01-01T03:58:58Z |
+| [rEFInd](git@github.com:mix-mirror/rEFInd.git) | master | 2026-01-07T01:01:06Z | `cf542da` | Fix build problems on Debian Testing caused by objcopy changes | 2027-01-01T03:57:28Z |
+| [iptables](git@github.com:mix-mirror/iptables.git) |  |  |  | ERROR: Git error during fetch origin: SSL error: unknown error; class=Ssl (16) | 2027-01-01T03:59:01Z |
