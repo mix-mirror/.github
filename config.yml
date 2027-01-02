@@ -93,7 +93,7 @@ repos:
       auth: *auth
   - name: SukiSU
     origin:
-      url: https://git.nya.shirkneko.top:20003/shirkneko/SukiSU.git
+      url: https://git.shirkneko.top/shirkneko/SukiSU.git
     target:
       url: git@github.com:mix-mirror/SukiSU.git
       auth: *auth
